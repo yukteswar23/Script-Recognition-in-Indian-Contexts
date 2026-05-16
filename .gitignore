@@ -11,8 +11,8 @@ env/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Models - keep .pth files (they are needed)
-# *.pth
+# Models - ignore large checkpoint files
+*.pth
 
 # IDE
 .vscode/
