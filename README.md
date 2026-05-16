@@ -12,7 +12,7 @@ A deep learning research project for recognition and classification of visually 
 
 This project uses the **BharatSceneTextDataset** for training and evaluation.
 
-- **Dataset Link**: [BharatSceneTextDataset](https://github.com/Bhashini-IITJ/BharatSceneTextDataset)
+- **Dataset Link**: [BharatSceneTextDataset](https://drive.google.com/drive/folders/1gjdmyTR_9B7U1-W7hWugewnSowjetXYC)
 
 ## Paper Citation
 
