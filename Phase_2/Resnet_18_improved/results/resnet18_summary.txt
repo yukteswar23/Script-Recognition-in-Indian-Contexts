@@ -1,0 +1,29 @@
+ResNet-18 Improved Script Identification Results
+==================================================
+
+Model: ResNet-18 (pretrained on ImageNet)
+Total Parameters: 11,311,436
+Trainable Parameters: 11,311,436
+
+Hyperparameters:
+  - Image Size: 256x256
+  - Batch Size: 32
+  - Epochs: 50
+  - Optimizer: AdamW (lr=1e-4, weight_decay=0.01)
+  - LR Scheduler: Cosine Annealing with Warmup
+  - Loss: Label Smoothing (smoothing=0.1)
+  - Dropout: 0.5 + 0.3
+
+Data Augmentation:
+  - RandomCrop ({IMAGE_SIZE}x{IMAGE_SIZE})
+  - RandomHorizontalFlip
+  - RandomPerspective
+  - RandomAffine
+  - RandomRotation
+  - ColorJitter
+  - RandomErasing
+
+Results:
+  - Best Validation Accuracy: 75.99%
+  - Previous (Original ResNet-18): ~67.68%
+  - Improvement: +8.31%

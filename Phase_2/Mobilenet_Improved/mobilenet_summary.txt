@@ -1,0 +1,27 @@
+
+MobileNet-V3-Small Model Summary
+================================
+
+Model: MobileNet-V3-Small (pretrained on ImageNet)
+Total Parameters: 1,078,316
+
+Training Configuration:
+- Image Size: 256x256
+- Batch Size: 32
+- Epochs: 50
+- Optimizer: AdamW (lr=1e-4, weight_decay=0.01)
+- Scheduler: Cosine Annealing with 5-epoch warmup
+- Loss: Label Smoothing CrossEntropy (smoothing=0.1)
+- Early Stopping: Patience = 10
+
+Data Augmentation:
+- RandomCrop, RandomHorizontalFlip
+- RandomPerspective, RandomAffine, RandomRotation
+- ColorJitter, RandomGrayscale
+- RandomErasing
+
+Results:
+- Best Validation Accuracy: 0.8230 (82.30%)
+- Best Epoch: 50
+
+Classes: ['assamese', 'bengali', 'gujarati', 'hindi', 'kannada', 'malayalam', 'marathi', 'odia', 'punjabi', 'tamil', 'telugu', 'english']
